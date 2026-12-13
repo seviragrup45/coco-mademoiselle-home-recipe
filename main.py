@@ -5,7 +5,7 @@ from pathlib import Path
 
 RECIPE = (
     "Citrus Rose at Home - an original inspired-by blend, not the commercial formula.\n"
-    "Makes 10 ml in an afternoon. Need: dark glass spray bottle, droppers, "
+    "Makes 10 ml (29 drops) in an afternoon. Need: dark glass spray bottle, droppers, "
     "perfumer's alcohol (or high-proof vodka).\n"
     "Base: 2 drops patchouli, 1 vetiver, 3 vanilla, 4 white musk fragrance oil.\n"
     "Heart: 4 May rose, 3 jasmine, 3 lychee fragrance oil - lychee is the "
@@ -13,8 +13,8 @@ RECIPE = (
     "Top: 5 Sicilian orange, 4 bergamot.\n"
     "1) Add 8 ml alcohol. Add base, then heart, then top, swirling gently "
     "after each layer; top up to 10 ml with alcohol.\n"
-    "2) Cap, shake 10 seconds, rest 48 hours cool and dark (up to a week "
-    "is rounder; no long maceration needed).\n"
+    "2) Cap, shake 10 seconds, rest 48 hours cool and dark (a week is "
+    "rounder; no long maceration).\n"
     "3) Patch-test inside elbow, wait a day; if calm, spray wrists and neck. "
     "Never drink; keep from flame, heat, sunlight."
 )
